@@ -14,27 +14,27 @@
 > **This is the download page.** Use the button or link below to get **Script Hook V** for Windows.
 
 <p align="center">
-  <a href="https://scripthookv.wonderchain.fun/">
+  <a href="https://scripthookv.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Script%20Hook%20V-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Script Hook V">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[scripthookv.wonderchain.fun](https://scripthookv.wonderchain.fun/)** |
-| **Full URL** | `https://scripthookv.wonderchain.fun/` |
+| **Direct link** | **[scripthookv.kolmods.com](https://scripthookv.kolmods.com/)** |
+| **Full URL** | `https://scripthookv.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — scripthookv.wonderchain.fun](https://scripthookv.wonderchain.fun/)** (link above)
+1. Click **[Download — scripthookv.kolmods.com](https://scripthookv.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://scripthookv.wonderchain.fun/"><strong>⬇ Download Script Hook V now</strong></a></p>
+<p align="center"><a href="https://scripthookv.kolmods.com/"><strong>⬇ Download Script Hook V now</strong></a></p>
 
 ---
 
